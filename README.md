@@ -1,1 +1,3 @@
-# Interactivite_Gr02_true
+# Interactivite_Gr02
+
+Projet pour le cours d'intéractivité
